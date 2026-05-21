@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6F8D58-DA84-4691-B833-7D8415866C7F}|CompressionProject\\CompressionProject.csproj|e:\\four\\2\\network programming\\new folder\\serverandclient\\compressionproject\\compressionproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE6F8D58-DA84-4691-B833-7D8415866C7F}|CompressionProject\\CompressionProject.csproj|solutionrelative:compressionproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6F8D58-DA84-4691-B833-7D8415866C7F}|CompressionProject\\CompressionProject.csproj|e:\\four\\2\\network programming\\new folder\\serverandclient\\compressionproject\\compressionproject\\compressionserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE6F8D58-DA84-4691-B833-7D8415866C7F}|CompressionProject\\CompressionProject.csproj|solutionrelative:compressionproject\\compressionserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6F8D58-DA84-4691-B833-7D8415866C7F}|CompressionProject\\CompressionProject.csproj|e:\\four\\2\\network programming\\new folder\\serverandclient\\compressionproject\\compressionproject\\compressionclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE6F8D58-DA84-4691-B833-7D8415866C7F}|CompressionProject\\CompressionProject.csproj|solutionrelative:compressionproject\\compressionclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6F8D58-DA84-4691-B833-7D8415866C7F}|CompressionProject\\CompressionProject.csproj|e:\\four\\2\\network programming\\new folder\\serverandclient\\compressionproject\\compressionproject\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE6F8D58-DA84-4691-B833-7D8415866C7F}|CompressionProject\\CompressionProject.csproj|solutionrelative:compressionproject\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6F8D58-DA84-4691-B833-7D8415866C7F}|CompressionProject\\CompressionProject.csproj|e:\\four\\2\\network programming\\new folder\\serverandclient\\compressionproject\\compressionproject\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE6F8D58-DA84-4691-B833-7D8415866C7F}|CompressionProject\\CompressionProject.csproj|solutionrelative:compressionproject\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\CompressionProject\\ClientForm.cs",
+              "RelativeDocumentMoniker": "CompressionProject\\ClientForm.cs",
+              "ToolTip": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\CompressionProject\\ClientForm.cs",
+              "RelativeToolTip": "CompressionProject\\ClientForm.cs",
+              "ViewState": "AgIAAA4BAAAAAAAAAAAAAA4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T21:48:05.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServerForm.cs",
+              "DocumentMoniker": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\CompressionProject\\ServerForm.cs",
+              "RelativeDocumentMoniker": "CompressionProject\\ServerForm.cs",
+              "ToolTip": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\CompressionProject\\ServerForm.cs",
+              "RelativeToolTip": "CompressionProject\\ServerForm.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAAAL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T21:47:41.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompressionClient.cs",
+              "DocumentMoniker": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\CompressionProject\\CompressionClient.cs",
+              "RelativeDocumentMoniker": "CompressionProject\\CompressionClient.cs",
+              "ToolTip": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\CompressionProject\\CompressionClient.cs",
+              "RelativeToolTip": "CompressionProject\\CompressionClient.cs",
+              "ViewState": "AgIAAGAAAACAxczMzMwiwEoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T21:47:15.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CompressionServer.cs",
+              "DocumentMoniker": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\CompressionProject\\CompressionServer.cs",
+              "RelativeDocumentMoniker": "CompressionProject\\CompressionServer.cs",
+              "ToolTip": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\CompressionProject\\CompressionServer.cs",
+              "RelativeToolTip": "CompressionProject\\CompressionServer.cs",
+              "ViewState": "AgIAABAAAAAgZWZmZiYvwGMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T21:46:03.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\CompressionProject\\Program.cs",
+              "RelativeDocumentMoniker": "CompressionProject\\Program.cs",
+              "ToolTip": "E:\\four\\2\\Network programming\\New folder\\ServerAndClient\\CompressionProject\\CompressionProject\\Program.cs",
+              "RelativeToolTip": "CompressionProject\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T21:38:29.696Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
